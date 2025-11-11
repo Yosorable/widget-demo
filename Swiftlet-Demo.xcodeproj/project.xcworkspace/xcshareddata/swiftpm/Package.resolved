@@ -1,0 +1,15 @@
+{
+  "originHash" : "bebf412da2c35bd1f9e2622d1232b54f5968408918d8eed454ea86d70c04b9f9",
+  "pins" : [
+    {
+      "identity" : "ecmaswift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Yosorable/ECMASwift",
+      "state" : {
+        "branch" : "main",
+        "revision" : "92f4e3b51d4aed0ebaa0993f5801833b45cdac6c"
+      }
+    }
+  ],
+  "version" : 3
+}

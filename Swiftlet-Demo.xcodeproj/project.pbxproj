@@ -1,0 +1,590 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		484CC8E32EC1CA430074DA1B /* ECMASwift in Frameworks */ = {isa = PBXBuildFile; productRef = 484CC8E22EC1CA430074DA1B /* ECMASwift */; };
+		484CC8FC2EC1F7080074DA1B /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 484CC8FB2EC1F7080074DA1B /* WidgetKit.framework */; };
+		484CC8FE2EC1F7080074DA1B /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 484CC8FD2EC1F7080074DA1B /* SwiftUI.framework */; };
+		484CC9092EC1F7090074DA1B /* Swiftlet-Demo-WidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 484CC8F92EC1F7080074DA1B /* Swiftlet-Demo-WidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		484CC9282EC1FCC30074DA1B /* ECMASwift in Frameworks */ = {isa = PBXBuildFile; productRef = 484CC9272EC1FCC30074DA1B /* ECMASwift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		484CC9072EC1F7090074DA1B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 48D4273A2EC06FB00085F644 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 484CC8F82EC1F7080074DA1B;
+			remoteInfo = "Swiftlet-Demo-WidgetExtension";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		484CC90E2EC1F7090074DA1B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				484CC9092EC1F7090074DA1B /* Swiftlet-Demo-WidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		484CC8F92EC1F7080074DA1B /* Swiftlet-Demo-WidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Swiftlet-Demo-WidgetExtension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		484CC8FB2EC1F7080074DA1B /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		484CC8FD2EC1F7080074DA1B /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		484CC92E2EC205410074DA1B /* Swiftlet-Demo-WidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Swiftlet-Demo-WidgetExtension.entitlements"; sourceTree = "<group>"; };
+		48D427422EC06FB00085F644 /* Swiftlet-Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Swiftlet-Demo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		484CC90A2EC1F7090074DA1B /* Exceptions for "Swiftlet-Demo-Widget" folder in "Swiftlet-Demo-WidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 484CC8F82EC1F7080074DA1B /* Swiftlet-Demo-WidgetExtension */;
+		};
+		484CC9212EC1FC690074DA1B /* Exceptions for "Swiftlet-Demo" folder in "Swiftlet-Demo-WidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Core/Global.swift,
+				Core/js/core.js,
+				Core/js/demo1.js,
+				Core/Renderer.swift,
+				Core/SwiftletCore.swift,
+				Core/Views/SLAsyncImage.swift,
+				Core/Views/SLButton.swift,
+				Core/Views/SLHStack.swift,
+				Core/Views/SLSpacer.swift,
+				Core/Views/SLText.swift,
+				Core/Views/SLVStack.swift,
+				Core/Views/ViewProtocol.swift,
+			);
+			target = 484CC8F82EC1F7080074DA1B /* Swiftlet-Demo-WidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		484CC8FF2EC1F7080074DA1B /* Swiftlet-Demo-Widget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				484CC90A2EC1F7090074DA1B /* Exceptions for "Swiftlet-Demo-Widget" folder in "Swiftlet-Demo-WidgetExtension" target */,
+			);
+			path = "Swiftlet-Demo-Widget";
+			sourceTree = "<group>";
+		};
+		48D427442EC06FB00085F644 /* Swiftlet-Demo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				484CC9212EC1FC690074DA1B /* Exceptions for "Swiftlet-Demo" folder in "Swiftlet-Demo-WidgetExtension" target */,
+			);
+			path = "Swiftlet-Demo";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		484CC8F62EC1F7080074DA1B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				484CC8FE2EC1F7080074DA1B /* SwiftUI.framework in Frameworks */,
+				484CC9282EC1FCC30074DA1B /* ECMASwift in Frameworks */,
+				484CC8FC2EC1F7080074DA1B /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		48D4273F2EC06FB00085F644 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				484CC8E32EC1CA430074DA1B /* ECMASwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		484CC8FA2EC1F7080074DA1B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				484CC8FB2EC1F7080074DA1B /* WidgetKit.framework */,
+				484CC8FD2EC1F7080074DA1B /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		48D427392EC06FB00085F644 = {
+			isa = PBXGroup;
+			children = (
+				484CC92E2EC205410074DA1B /* Swiftlet-Demo-WidgetExtension.entitlements */,
+				48D427442EC06FB00085F644 /* Swiftlet-Demo */,
+				484CC8FF2EC1F7080074DA1B /* Swiftlet-Demo-Widget */,
+				484CC8FA2EC1F7080074DA1B /* Frameworks */,
+				48D427432EC06FB00085F644 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		48D427432EC06FB00085F644 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				48D427422EC06FB00085F644 /* Swiftlet-Demo.app */,
+				484CC8F92EC1F7080074DA1B /* Swiftlet-Demo-WidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		484CC8F82EC1F7080074DA1B /* Swiftlet-Demo-WidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 484CC90B2EC1F7090074DA1B /* Build configuration list for PBXNativeTarget "Swiftlet-Demo-WidgetExtension" */;
+			buildPhases = (
+				484CC8F52EC1F7080074DA1B /* Sources */,
+				484CC8F62EC1F7080074DA1B /* Frameworks */,
+				484CC8F72EC1F7080074DA1B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				484CC8FF2EC1F7080074DA1B /* Swiftlet-Demo-Widget */,
+			);
+			name = "Swiftlet-Demo-WidgetExtension";
+			packageProductDependencies = (
+				484CC9272EC1FCC30074DA1B /* ECMASwift */,
+			);
+			productName = "Swiftlet-Demo-WidgetExtension";
+			productReference = 484CC8F92EC1F7080074DA1B /* Swiftlet-Demo-WidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		48D427412EC06FB00085F644 /* Swiftlet-Demo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 48D4274D2EC06FB00085F644 /* Build configuration list for PBXNativeTarget "Swiftlet-Demo" */;
+			buildPhases = (
+				48D4273E2EC06FB00085F644 /* Sources */,
+				48D4273F2EC06FB00085F644 /* Frameworks */,
+				48D427402EC06FB00085F644 /* Resources */,
+				484CC90E2EC1F7090074DA1B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				484CC9082EC1F7090074DA1B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				48D427442EC06FB00085F644 /* Swiftlet-Demo */,
+			);
+			name = "Swiftlet-Demo";
+			packageProductDependencies = (
+				484CC8E22EC1CA430074DA1B /* ECMASwift */,
+			);
+			productName = "Swiftlet-Demo";
+			productReference = 48D427422EC06FB00085F644 /* Swiftlet-Demo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		48D4273A2EC06FB00085F644 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					484CC8F82EC1F7080074DA1B = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					48D427412EC06FB00085F644 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 48D4273D2EC06FB00085F644 /* Build configuration list for PBXProject "Swiftlet-Demo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 48D427392EC06FB00085F644;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				484CC8E12EC1CA430074DA1B /* XCRemoteSwiftPackageReference "ECMASwift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 48D427432EC06FB00085F644 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				48D427412EC06FB00085F644 /* Swiftlet-Demo */,
+				484CC8F82EC1F7080074DA1B /* Swiftlet-Demo-WidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		484CC8F72EC1F7080074DA1B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		48D427402EC06FB00085F644 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		484CC8F52EC1F7080074DA1B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		48D4273E2EC06FB00085F644 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		484CC9082EC1F7090074DA1B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 484CC8F82EC1F7080074DA1B /* Swiftlet-Demo-WidgetExtension */;
+			targetProxy = 484CC9072EC1F7090074DA1B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		484CC90C2EC1F7090074DA1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = "Swiftlet-Demo-WidgetExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4UWZ7NY5YH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Swiftlet-Demo-Widget/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Swiftlet-Demo-Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lzyable.Swiftlet-Demo.Swiftlet-Demo-Widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		484CC90D2EC1F7090074DA1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = "Swiftlet-Demo-WidgetExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4UWZ7NY5YH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Swiftlet-Demo-Widget/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Swiftlet-Demo-Widget";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lzyable.Swiftlet-Demo.Swiftlet-Demo-Widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		48D4274B2EC06FB00085F644 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4UWZ7NY5YH;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		48D4274C2EC06FB00085F644 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4UWZ7NY5YH;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		48D4274E2EC06FB00085F644 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Swiftlet-Demo/Swiftlet-Demo.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4UWZ7NY5YH;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lzyable.Swiftlet-Demo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		48D4274F2EC06FB00085F644 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Swiftlet-Demo/Swiftlet-Demo.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 4UWZ7NY5YH;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportsDocumentBrowser = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.lzyable.Swiftlet-Demo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		484CC90B2EC1F7090074DA1B /* Build configuration list for PBXNativeTarget "Swiftlet-Demo-WidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				484CC90C2EC1F7090074DA1B /* Debug */,
+				484CC90D2EC1F7090074DA1B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		48D4273D2EC06FB00085F644 /* Build configuration list for PBXProject "Swiftlet-Demo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				48D4274B2EC06FB00085F644 /* Debug */,
+				48D4274C2EC06FB00085F644 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		48D4274D2EC06FB00085F644 /* Build configuration list for PBXNativeTarget "Swiftlet-Demo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				48D4274E2EC06FB00085F644 /* Debug */,
+				48D4274F2EC06FB00085F644 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		484CC8E12EC1CA430074DA1B /* XCRemoteSwiftPackageReference "ECMASwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Yosorable/ECMASwift";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		484CC8E22EC1CA430074DA1B /* ECMASwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 484CC8E12EC1CA430074DA1B /* XCRemoteSwiftPackageReference "ECMASwift" */;
+			productName = ECMASwift;
+		};
+		484CC9272EC1FCC30074DA1B /* ECMASwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 484CC8E12EC1CA430074DA1B /* XCRemoteSwiftPackageReference "ECMASwift" */;
+			productName = ECMASwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 48D4273A2EC06FB00085F644 /* Project object */;
+}
